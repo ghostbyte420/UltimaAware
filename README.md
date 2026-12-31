@@ -41,7 +41,7 @@ I first built an earlier MCP server called `vseUOAware` to give AI eyes into tho
 
 UltimaAware runs over `stdio` as a local MCP server inside Visual Studio (or any MCP client):
 
-- **Shared Rules Gate (`AgentRules.Gate`):** Before any UltimaAware tool runs, the server checks the live stamp written by **AgentRules** in `%LOCALAPPDATA%\AgentRules\rules_read.stamp`. If the rules were not read — or if the server was rebuilt — calls are refused until the AI reads the rules again.
+- **Shared Rules Gate (`AgentRules.Gate`):** Before any UltimaAware tool runs, the server checks the live stamp written by **[AgentRules](https://github.com/aasrossi/AgentRules)** in `%LOCALAPPDATA%\AgentRules\rules_read.stamp`. If the rules were not read — or if the server was rebuilt — calls are refused until the AI reads the rules again. 
 
 - **Clean Pure-C# Asset Exports:** Because MCP chat replies are text-only, visual and audio tools save PNG images and WAV files into an organized `uoaExport` folder (or any full `.png` / `.wav` path you give) and return the saved file path.
 
