@@ -1,0 +1,8 @@
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\UltimaAware.pdb
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\AgentRules.Gate.pdb
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\TileRoles.txt
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\Diagrams\ins\ins.png
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\Diagrams\ins\ins_grid.png
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\Diagrams\outs\outs.png
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\Diagrams\outs\outs_grid.png
+C:\Users\aasro\Desktop\MCP\UltimaAware\UltimaAware.Build\Publish\UltimaAware.exe

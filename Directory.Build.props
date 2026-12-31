@@ -1,0 +1,25 @@
+<Project>
+
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <BuildRoot>$(MSBuildThisFileDirectory)UltimaAware.Build\</BuildRoot>
+    <BaseIntermediateOutputPath>$(BuildRoot)obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <!-- A stray project-level obj folder would otherwise compile its generated files a second time. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(MSBuildProjectName)' == 'UltimaAware'">
+    <OutputPath>$(BuildRoot)$(Configuration)\</OutputPath>
+    <PublishDir>$(BuildRoot)Publish\</PublishDir>
+  </PropertyGroup>
+
+  <!-- Only the server writes to UltimaAware.Build\<Configuration>, so parallel builds never share a file. -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'UltimaAware'">
+    <BaseOutputPath>$(BuildRoot)obj\$(MSBuildProjectName)\bin\</BaseOutputPath>
+    <OutputPath>$(BaseOutputPath)$(Configuration)\</OutputPath>
+  </PropertyGroup>
+
+</Project>

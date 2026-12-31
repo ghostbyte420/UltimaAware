@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "UltimaAware": {
+      "type": "stdio",
+      "command": "C:\\Users\\aasro\\Desktop\\MCP\\UltimaAware\\UltimaAware.Build\\Publish\\UltimaAware.exe",
+      "args": []
+    }
+  }
+}
